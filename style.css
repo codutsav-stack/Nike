@@ -138,3 +138,131 @@
     padding-top: 70px;
     padding-left: 45px;
 }
+
+/* PREMIUM NIKE FOOTER */
+
+.footer {
+    position: relative;
+    background-color: #111;
+    color: white;
+    padding: 65px 7% 20px;
+    font-family: "Poppins", sans-serif;
+    z-index: 1;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.footer-brand h1 {
+    font-size: 65px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1;
+}
+
+.footer-brand h1 span {
+    color: red;
+}
+
+.footer-brand > p:first-of-type {
+    color: red;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+.footer-desc {
+    max-width: 270px;
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.footer-links,
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-social a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: red;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* RESPONSIVE FOOTER */
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 45px 6% 20px;
+    }
+
+    .footer-top {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand h1 {
+        font-size: 50px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+}
